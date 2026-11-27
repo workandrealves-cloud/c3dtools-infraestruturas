@@ -1,0 +1,12 @@
+bin/
+obj/
+.vs/
+*.user
+__pycache__/
+*.log
+ErrorReports/
+backup_dll/
+
+.remember/
+.claude/
+*.bak
